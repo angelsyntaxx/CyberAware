@@ -1,0 +1,189 @@
+:root {
+  color-scheme: dark;
+  box-sizing: border-box;
+  padding-top: env(safe-area-inset-top,0px);
+  padding-bottom: env(safe-area-inset-bottom,0px);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #080808;
+  color: #fff;
+  font: 16px/1.65 Inter,sans-serif;
+}
+
+h1, h2, h3 {
+  font-family: 'Space Grotesk',sans-serif;
+  line-height: 1.15;
+}
+
+h1 {
+  font-size: clamp(2.2rem,7vw,4.2rem);
+  margin: .3em 0;
+}
+
+a {
+  color: #FFD600;
+}
+
+p, li {
+  color: #BDBDBD;
+  max-width: 70ch;
+}
+
+header {
+  position: sticky;
+  top: env(safe-area-inset-top,0px);
+  background: #080808;
+  border-bottom: 1px solid #303030;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  padding: 12px 5vw;
+  z-index: 2;
+}
+
+header a {
+  color: #fff;
+  text-decoration: none;
+}
+
+header .logo {
+  color: #FFD600;
+  font-weight: 700;
+  margin-right: auto;
+}
+
+main, footer {
+  max-width: 1080px;
+  margin: auto;
+  padding: 28px 5vw;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(240px,1fr));
+  gap: 16px;
+}
+
+.card {
+  background: #141414;
+  border: 1px solid #303030;
+  border-radius: 14px;
+  padding: 20px;
+  margin-bottom: 12px;
+}
+
+.btn {
+  display: inline-block;
+  background: #FFD600;
+  color: #080808;
+  border: 0;
+  border-radius: 8px;
+  padding: 10px 18px;
+  font: 600 15px Inter,sans-serif;
+  cursor: pointer;
+  text-decoration: none;
+  margin: 4px 6px 4px 0;
+}
+
+.opt {
+  display: block;
+  width: 100%;
+  text-align: left;
+  background: #141414;
+  color: #fff;
+  border: 1px solid #303030;
+  border-radius: 8px;
+  padding: 12px;
+  margin: 8px 0;
+  font: inherit;
+  cursor: pointer;
+}
+
+.ok {
+  border-color: #FFD600;
+  background: #2b2600;
+}
+
+.no {
+  border-color: #ff6b6b;
+}
+
+progress {
+  width: 100%;
+  accent-color: #FFD600;
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  background: #141414;
+  color: #fff;
+  border: 1px solid #303030;
+  border-radius: 8px;
+  font: inherit;
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(280px,1fr));
+  align-items: center;
+  gap: 24px;
+}
+
+.hero svg {
+  width: 100%;
+  max-width: 380px;
+  margin: auto;
+}
+
+.flow {
+  stroke-dasharray: 6 8;
+  animation: f 3s linear infinite;
+}
+
+@keyframes f {
+  to {
+    stroke-dashoffset: -56;
+  }
+}
+
+@media(prefers-reduced-motion:reduce) {
+  .flow {
+    animation: none;
+  }
+}
+
+[hidden] {
+  display: none!important;
+}
+
+.flow, .node, .shield, .tick {
+  fill: none;
+  stroke: #FFD600;
+}
+
+.node, .shield {
+  fill: #141414;
+}
+
+.node {
+  stroke: #303030;
+}
+
+.shield {
+  stroke-width: 4;
+}
+
+.tick {
+  stroke-width: 10;
+}
+
+li.met {
+  color: #FFD600;
+}

@@ -1,0 +1,1509 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>CyberAware</title>
+    <meta name="claude:search" content="CyberAware is a cybersecurity awareness site with eight learning modules, quizzes, practice challenges and progress tracking. Black, white and yellow with honeycomb graphics.">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header>
+      <a class="logo" href="#home">⬢ CyberAware</a>
+      <a href="#learn">Learn</a>
+      <a href="#topics">Topics</a>
+      <a href="#quizzes">Quizzes</a>
+      <a href="#challenges">Challenges</a>
+      <a href="#resources">Resources</a>
+      <a href="#about">About</a>
+    </header>
+
+    <main>
+
+      <section class="page" id="home" hidden>
+        <div class="hero">
+          <div>
+            <h1>Stay Aware. Stay Secure.</h1>
+            <p>
+              Empowering individuals with the knowledge and skills to navigate the digital
+              world safely. Learn cybersecurity, recognise online threats and protect your
+              digital identity.
+            </p>
+            <a class="btn" href="#learn">Start learning</a>
+            <a class="btn" href="#topics">Explore cybersecurity</a>
+          </div>
+          <svg viewBox="0 0 300 300" role="img" aria-label="Shield connected to a network">
+            <path class="flow" d="M150 150L40 50"/>
+            <path class="node" d="M22 50l9-16h18l9 16-9 16h-18z"/>
+            <path class="flow" d="M150 150L260 60"/>
+            <path class="node" d="M242 60l9-16h18l9 16-9 16h-18z"/>
+            <path class="flow" d="M150 150L30 230"/>
+            <path class="node" d="M12 230l9-16h18l9 16-9 16h-18z"/>
+            <path class="flow" d="M150 150L265 240"/>
+            <path class="node" d="M247 240l9-16h18l9 16-9 16h-18z"/>
+            <path class="shield" d="M150 70l65 25v50c0 45-30 72-65 88-35-16-65-43-65-88V95z"/>
+            <path class="tick" d="M122 150l20 20 38-40"/>
+          </svg>
+        </div>
+        <div class="grid">
+          <div class="card"><h2>8</h2>learning modules</div>
+          <div class="card"><h2>32</h2>lessons</div>
+          <div class="card"><h2>40</h2>quiz questions</div>
+          <div class="card"><h2>3</h2>practical challenges</div>
+        </div>
+        <h2>Your digital safety starts here</h2>
+        <div class="grid">
+          <div class="card">
+            <h3>Introduction to Cybersecurity</h3>
+            <p>
+              Cybersecurity is the practice of protecting devices, networks, applications and
+              information from unauthorised access, damage, theft or disruption. It combines
+              technology, processes and people.
+            </p>
+            <p class="done" data-module="0" hidden>Completed ✓</p>
+            <a class="btn" href="#module-0">View module</a>
+          </div>
+          <div class="card">
+            <h3>Password and Account Security</h3>
+            <p>
+              Accounts are gateways to personal and business information. Strong
+              authentication practices reduce the risk of unauthorised access and account
+              takeover.
+            </p>
+            <p class="done" data-module="1" hidden>Completed ✓</p>
+            <a class="btn" href="#module-1">View module</a>
+          </div>
+          <div class="card">
+            <h3>Phishing and Social Engineering</h3>
+            <p>
+              Social engineering manipulates people into revealing information or taking
+              unsafe actions. Phishing is a common form that uses deceptive messages, websites
+              or calls.
+            </p>
+            <p class="done" data-module="2" hidden>Completed ✓</p>
+            <a class="btn" href="#module-2">View module</a>
+          </div>
+          <div class="card">
+            <h3>Malware and Cyber Threats</h3>
+            <p>
+              Malware is software designed to perform harmful or unauthorised actions.
+              Understanding common malware types helps users reduce exposure and respond
+              appropriately.
+            </p>
+            <p class="done" data-module="3" hidden>Completed ✓</p>
+            <a class="btn" href="#module-3">View module</a>
+          </div>
+          <div class="card">
+            <h3>Network and Internet Security</h3>
+            <p>
+              Networks connect devices and services so they can communicate. Network security
+              protects this communication and reduces the chance of unauthorised access or
+              disruption.
+            </p>
+            <p class="done" data-module="4" hidden>Completed ✓</p>
+            <a class="btn" href="#module-4">View module</a>
+          </div>
+          <div class="card">
+            <h3>Data Protection and Privacy</h3>
+            <p>
+              Data protection focuses on handling information responsibly throughout its
+              lifecycle. Privacy practices help individuals and organisations reduce
+              unnecessary exposure of personal information.
+            </p>
+            <p class="done" data-module="5" hidden>Completed ✓</p>
+            <a class="btn" href="#module-5">View module</a>
+          </div>
+          <div class="card">
+            <h3>Social Media and Digital Safety</h3>
+            <p>
+              Social media can expose personal information and create opportunities for scams,
+              impersonation and harassment. Good privacy habits reduce the amount of
+              information available to attackers.
+            </p>
+            <p class="done" data-module="6" hidden>Completed ✓</p>
+            <a class="btn" href="#module-6">View module</a>
+          </div>
+          <div class="card">
+            <h3>Device and Application Security</h3>
+            <p>
+              Devices and applications need ongoing maintenance. Secure configuration,
+              updates, permissions and safe installation practices help reduce
+              vulnerabilities.
+            </p>
+            <p class="done" data-module="7" hidden>Completed ✓</p>
+            <a class="btn" href="#module-7">View module</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="page" id="learn" hidden>
+        <h1>Learn</h1>
+        <p><span id="percent">0</span>% of modules completed</p>
+        <progress id="overall" max="100" value="0"></progress>
+        <div class="grid">
+          <div class="card">
+            <h3>Introduction to Cybersecurity</h3>
+            <p>
+              Cybersecurity is the practice of protecting devices, networks, applications and
+              information from unauthorised access, damage, theft or disruption. It combines
+              technology, processes and people.
+            </p>
+            <p class="done" data-module="0" hidden>Completed ✓</p>
+            <a class="btn" href="#module-0">View module</a>
+          </div>
+          <div class="card">
+            <h3>Password and Account Security</h3>
+            <p>
+              Accounts are gateways to personal and business information. Strong
+              authentication practices reduce the risk of unauthorised access and account
+              takeover.
+            </p>
+            <p class="done" data-module="1" hidden>Completed ✓</p>
+            <a class="btn" href="#module-1">View module</a>
+          </div>
+          <div class="card">
+            <h3>Phishing and Social Engineering</h3>
+            <p>
+              Social engineering manipulates people into revealing information or taking
+              unsafe actions. Phishing is a common form that uses deceptive messages, websites
+              or calls.
+            </p>
+            <p class="done" data-module="2" hidden>Completed ✓</p>
+            <a class="btn" href="#module-2">View module</a>
+          </div>
+          <div class="card">
+            <h3>Malware and Cyber Threats</h3>
+            <p>
+              Malware is software designed to perform harmful or unauthorised actions.
+              Understanding common malware types helps users reduce exposure and respond
+              appropriately.
+            </p>
+            <p class="done" data-module="3" hidden>Completed ✓</p>
+            <a class="btn" href="#module-3">View module</a>
+          </div>
+          <div class="card">
+            <h3>Network and Internet Security</h3>
+            <p>
+              Networks connect devices and services so they can communicate. Network security
+              protects this communication and reduces the chance of unauthorised access or
+              disruption.
+            </p>
+            <p class="done" data-module="4" hidden>Completed ✓</p>
+            <a class="btn" href="#module-4">View module</a>
+          </div>
+          <div class="card">
+            <h3>Data Protection and Privacy</h3>
+            <p>
+              Data protection focuses on handling information responsibly throughout its
+              lifecycle. Privacy practices help individuals and organisations reduce
+              unnecessary exposure of personal information.
+            </p>
+            <p class="done" data-module="5" hidden>Completed ✓</p>
+            <a class="btn" href="#module-5">View module</a>
+          </div>
+          <div class="card">
+            <h3>Social Media and Digital Safety</h3>
+            <p>
+              Social media can expose personal information and create opportunities for scams,
+              impersonation and harassment. Good privacy habits reduce the amount of
+              information available to attackers.
+            </p>
+            <p class="done" data-module="6" hidden>Completed ✓</p>
+            <a class="btn" href="#module-6">View module</a>
+          </div>
+          <div class="card">
+            <h3>Device and Application Security</h3>
+            <p>
+              Devices and applications need ongoing maintenance. Secure configuration,
+              updates, permissions and safe installation practices help reduce
+              vulnerabilities.
+            </p>
+            <p class="done" data-module="7" hidden>Completed ✓</p>
+            <a class="btn" href="#module-7">View module</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="page" id="module-0" hidden>
+        <h1>Introduction to Cybersecurity</h1>
+        <p>
+          Cybersecurity is the practice of protecting devices, networks, applications and
+          information from unauthorised access, damage, theft or disruption. It combines
+          technology, processes and people.
+        </p>
+        <h2>Learning objectives</h2>
+        <ul>
+          <li>Define cybersecurity and explain why it matters.</li>
+          <li>Identify common digital assets and threats.</li>
+          <li>Explain the Confidentiality, Integrity and Availability (CIA) triad.</li>
+          <li>Recognise the roles of people, processes and technology in security.</li>
+        </ul>
+        <article class="card">
+          <h3>1.1 What is cybersecurity?</h3>
+          <p>
+            Cybersecurity protects digital systems and information. It includes preventing
+            attacks, detecting suspicious activity, responding to incidents and recovering
+            services. It applies to personal devices, businesses, schools, government
+            systems and online services.
+          </p>
+          <p>
+            Practical example: Examples include keeping a phone updated, using MFA on email,
+            restricting access to company files and backing up important information.
+          </p>
+        </article>
+        <article class="card">
+          <h3>1.2 Why cybersecurity matters</h3>
+          <p>
+            A cyber incident can expose private information, interrupt services, cause
+            financial loss and damage trust. Individuals can experience account takeover or
+            identity theft. Organisations may face downtime, regulatory consequences and
+            reputational damage.
+          </p>
+          <p>
+            Practical example: Think about the information stored in an email account:
+            password-reset links, personal conversations, invoices and access to other
+            services. Protecting one account can protect many others.
+          </p>
+        </article>
+        <article class="card">
+          <h3>1.3 The CIA triad</h3>
+          <p>
+            Confidentiality means information is only accessible to authorised people.
+            Integrity means information remains accurate and is changed only in authorised
+            ways. Availability means systems and information are accessible when needed.
+          </p>
+          <p>
+            Practical example: Confidentiality: encrypting a laptop. Integrity: using
+            permissions and change logs. Availability: maintaining tested backups and
+            resilient systems.
+          </p>
+        </article>
+        <article class="card">
+          <h3>1.4 Digital assets, threats and controls</h3>
+          <p>
+            Digital assets include devices, accounts, data, applications and network
+            services. A threat is a potential cause of harm. A vulnerability is a weakness
+            that could be exploited. A control is a safeguard that reduces risk.
+          </p>
+          <p>
+            Practical example: A lost, unencrypted laptop is an asset exposed to a threat
+            (theft) through a weakness (no encryption). Full-disk encryption and remote-wipe
+            capability are possible controls.
+          </p>
+        </article>
+        <h2>Key takeaways</h2>
+        <ul>
+          <li>
+            Cybersecurity is about protecting systems and information, not only installing
+            antivirus software.
+          </li>
+          <li>The CIA triad is a useful way to describe security objectives.</li>
+          <li>
+            A vulnerability is a weakness; a threat may exploit it; a control reduces the
+            risk.
+          </li>
+        </ul>
+        <a class="btn" href="#module-1">Next</a>
+        <button class="btn complete" data-module="0">Mark as completed</button>
+        <a class="btn" href="#quiz-0">Take the quiz</a>
+      </section>
+
+      <section class="page" id="module-1" hidden>
+        <h1>Password and Account Security</h1>
+        <p>
+          Accounts are gateways to personal and business information. Strong
+          authentication practices reduce the risk of unauthorised access and account
+          takeover.
+        </p>
+        <h2>Learning objectives</h2>
+        <ul>
+          <li>Create and manage strong, unique passwords.</li>
+          <li>Explain password managers and multi-factor authentication.</li>
+          <li>Understand authentication, authorisation, SSO and account recovery.</li>
+          <li>Recognise common password attacks.</li>
+        </ul>
+        <article class="card">
+          <h3>2.1 Strong and unique passwords</h3>
+          <p>
+            A strong password is difficult to guess and is not reused across services. A
+            longer passphrase made from unrelated words can be easier to remember and harder
+            to guess than a short, predictable password. Avoid names, birthdays and common
+            patterns.
+          </p>
+          <p>
+            Practical example: Use a unique password for each important account. Never share
+            passwords through chat or email. Change a password promptly if it may have been
+            exposed.
+          </p>
+        </article>
+        <article class="card">
+          <h3>2.2 Password managers</h3>
+          <p>
+            A password manager creates and stores unique passwords in an encrypted vault.
+            The user protects the vault with a strong master password and, where available,
+            MFA.
+          </p>
+          <p>
+            Practical example: Use a reputable password manager, enable MFA and keep
+            recovery options secure. Do not store passwords in plain-text documents or
+            unprotected notes.
+          </p>
+        </article>
+        <article class="card">
+          <h3>2.3 Multi-factor authentication (MFA)</h3>
+          <p>
+            MFA requires two or more different types of evidence: something you know
+            (password or PIN), something you have (security key or authenticator device) or
+            something you are (biometric). A second factor can reduce the impact of a stolen
+            password.
+          </p>
+          <p>
+            Practical example: Prefer phishing-resistant methods such as passkeys or
+            security keys where supported. Never approve an unexpected sign-in prompt.
+            Report repeated prompts as possible MFA fatigue attempts.
+          </p>
+        </article>
+        <article class="card">
+          <h3>2.4 Authentication, authorisation and SSO</h3>
+          <p>
+            Authentication verifies who a user is. Authorisation determines what an
+            authenticated user is allowed to do. Single Sign-On (SSO) lets a user access
+            multiple related services through one identity provider session. Account
+            recovery must be protected because it can bypass normal login controls.
+          </p>
+          <p>
+            Practical example: Use least privilege: give users only the access needed for
+            their work. Protect recovery email accounts and phone numbers. Review active
+            sessions and revoke those you do not recognise.
+          </p>
+        </article>
+        <h2>Key takeaways</h2>
+        <ul>
+          <li>Use unique passwords and store them safely.</li>
+          <li>
+            MFA adds another layer of protection but unexpected prompts should be denied.
+          </li>
+          <li>Authentication proves identity; authorisation controls permissions.</li>
+        </ul>
+        <a class="btn" href="#module-0">Previous</a>
+        <a class="btn" href="#module-2">Next</a>
+        <button class="btn complete" data-module="1">Mark as completed</button>
+        <a class="btn" href="#quiz-1">Take the quiz</a>
+      </section>
+
+      <section class="page" id="module-2" hidden>
+        <h1>Phishing and Social Engineering</h1>
+        <p>
+          Social engineering manipulates people into revealing information or taking
+          unsafe actions. Phishing is a common form that uses deceptive messages, websites
+          or calls.
+        </p>
+        <h2>Learning objectives</h2>
+        <ul>
+          <li>Define social engineering and phishing.</li>
+          <li>Identify warning signs in emails, texts, calls and websites.</li>
+          <li>Respond safely to suspicious messages.</li>
+          <li>Explain how to report suspected phishing.</li>
+        </ul>
+        <article class="card">
+          <h3>3.1 Understanding phishing</h3>
+          <p>
+            Phishing messages impersonate trusted organisations or people to persuade
+            recipients to click a link, open an attachment, disclose credentials or transfer
+            money. Messages may arrive by email, SMS, social media or collaboration tools.
+          </p>
+          <p>
+            Practical example: Be cautious of unexpected messages, urgent threats, prizes,
+            payment requests and requests for passwords or verification codes.
+          </p>
+        </article>
+        <article class="card">
+          <h3>3.2 Common forms of phishing</h3>
+          <p>
+            Email phishing targets inboxes. Spear phishing is tailored to a particular
+            person or organisation. Smishing uses SMS or messaging apps. Vishing uses voice
+            calls. Business email compromise may impersonate an executive or supplier to
+            request a payment or change of bank details.
+          </p>
+          <p>
+            Practical example: The channel may differ, but the core warning signs are
+            similar: unusual requests, pressure, mismatched sender details and links or
+            attachments that cannot be verified.
+          </p>
+        </article>
+        <article class="card">
+          <h3>3.3 Inspecting suspicious messages</h3>
+          <p>
+            Check the full sender address, context, spelling and unexpected changes in tone.
+            Hover over links on a computer to inspect the destination without opening it. Be
+            wary of shortened links and attachments you were not expecting.
+          </p>
+          <p>
+            Practical example: Do not use contact details supplied in the suspicious
+            message. Instead, contact the organisation using a known official website, app
+            or phone number.
+          </p>
+        </article>
+        <article class="card">
+          <h3>3.4 Safe response and reporting</h3>
+          <p>
+            Do not reply, click, download or provide information. Report the message using
+            your organisation's approved process or the platform's report-phishing function.
+            If you entered a password, change it from a trusted device, enable MFA and
+            notify the relevant support team.
+          </p>
+          <p>
+            Practical example: If money or sensitive data may have been sent, contact the
+            bank or relevant organisation immediately and preserve the message as evidence.
+          </p>
+        </article>
+        <h2>Key takeaways</h2>
+        <ul>
+          <li>Urgency and familiar logos do not prove a message is genuine.</li>
+          <li>Verify unusual requests through a separate, trusted channel.</li>
+          <li>Report suspicious messages rather than forwarding them casually.</li>
+        </ul>
+        <a class="btn" href="#module-1">Previous</a>
+        <a class="btn" href="#module-3">Next</a>
+        <button class="btn complete" data-module="2">Mark as completed</button>
+        <a class="btn" href="#quiz-2">Take the quiz</a>
+      </section>
+
+      <section class="page" id="module-3" hidden>
+        <h1>Malware and Cyber Threats</h1>
+        <p>
+          Malware is software designed to perform harmful or unauthorised actions.
+          Understanding common malware types helps users reduce exposure and respond
+          appropriately.
+        </p>
+        <h2>Learning objectives</h2>
+        <ul>
+          <li>Define malware and identify common types.</li>
+          <li>Explain how malware can reach a device.</li>
+          <li>Recognise warning signs of compromise.</li>
+          <li>Describe prevention and basic response steps.</li>
+        </ul>
+        <article class="card">
+          <h3>4.1 What is malware?</h3>
+          <p>
+            Malware is malicious software that may steal information, disrupt operations,
+            spy on activity or provide unauthorised access. It can affect computers, phones,
+            servers and other connected devices.
+          </p>
+          <p>
+            Practical example: Malware can be delivered through malicious attachments,
+            compromised websites, unsafe downloads, removable media or exploited software
+            vulnerabilities.
+          </p>
+        </article>
+        <article class="card">
+          <h3>4.2 Common malware types</h3>
+          <p>
+            A virus attaches to a file or program and spreads when it runs. A worm can
+            spread between systems without attaching to another file. A Trojan disguises
+            itself as legitimate software. Ransomware can encrypt or otherwise deny access
+            to data and demand payment. Spyware secretly collects information. A keylogger
+            records keystrokes.
+          </p>
+          <p>
+            Practical example: These categories describe behaviour. One malware family may
+            combine several capabilities.
+          </p>
+        </article>
+        <article class="card">
+          <h3>4.3 Warning signs</h3>
+          <p>
+            Possible warning signs include unexpected pop-ups, unknown applications, unusual
+            device activity, browser redirects, disabled security tools, unexplained account
+            activity or files becoming inaccessible.
+          </p>
+          <p>
+            Practical example: A single symptom does not prove malware is present. Record
+            what happened and follow trusted support procedures rather than installing
+            random 'cleaner' tools.
+          </p>
+        </article>
+        <article class="card">
+          <h3>4.4 Prevention and response</h3>
+          <p>
+            Keep operating systems and applications updated, install software from trusted
+            sources, use reputable endpoint protection, limit administrator privileges and
+            maintain backups. If compromise is suspected, disconnect the affected device
+            from networks when appropriate, notify IT/security support and preserve relevant
+            details.
+          </p>
+          <p>
+            Practical example: Do not pay a ransom or attempt complex remediation without
+            guidance. Use clean, tested backups and validated recovery procedures.
+          </p>
+        </article>
+        <h2>Key takeaways</h2>
+        <ul>
+          <li>Download software only from trusted sources.</li>
+          <li>Updates and least privilege reduce exposure.</li>
+          <li>
+            Report suspected compromise promptly and follow an incident response process.
+          </li>
+        </ul>
+        <a class="btn" href="#module-2">Previous</a>
+        <a class="btn" href="#module-4">Next</a>
+        <button class="btn complete" data-module="3">Mark as completed</button>
+        <a class="btn" href="#quiz-3">Take the quiz</a>
+      </section>
+
+      <section class="page" id="module-4" hidden>
+        <h1>Network and Internet Security</h1>
+        <p>
+          Networks connect devices and services so they can communicate. Network security
+          protects this communication and reduces the chance of unauthorised access or
+          disruption.
+        </p>
+        <h2>Learning objectives</h2>
+        <ul>
+          <li>Explain basic network security concepts.</li>
+          <li>Describe firewalls, VPNs and HTTPS.</li>
+          <li>Identify risks of public Wi-Fi.</li>
+          <li>Apply safer browsing practices.</li>
+        </ul>
+        <article class="card">
+          <h3>5.1 Network security basics</h3>
+          <p>
+            A network connects devices and systems to share data and services. Network
+            security uses controls such as segmentation, access restrictions, monitoring and
+            secure configurations to protect network traffic and resources.
+          </p>
+          <p>
+            Practical example: Only connect devices you trust to networks you manage. Change
+            default router credentials and use modern Wi-Fi security settings.
+          </p>
+        </article>
+        <article class="card">
+          <h3>5.2 Firewalls</h3>
+          <p>
+            A firewall monitors and controls network traffic according to defined rules. It
+            can allow or block connections based on factors such as source, destination,
+            port, protocol or application.
+          </p>
+          <p>
+            Practical example: Firewalls are useful controls but do not replace updates,
+            endpoint protection, secure passwords or user awareness.
+          </p>
+        </article>
+        <article class="card">
+          <h3>5.3 Public Wi-Fi and VPNs</h3>
+          <p>
+            Public Wi-Fi may be untrusted or misconfigured. Avoid sensitive activity on
+            networks you do not trust, confirm the correct network name and use HTTPS
+            websites. A VPN creates an encrypted tunnel between a device and a VPN service
+            or network, but it does not make every activity safe or guarantee anonymity.
+          </p>
+          <p>
+            Practical example: Use your mobile network or a trusted VPN when appropriate.
+            Keep file sharing turned off on public networks and do not ignore browser
+            certificate warnings.
+          </p>
+        </article>
+        <article class="card">
+          <h3>5.4 HTTPS and safe browsing</h3>
+          <p>
+            HTTPS uses TLS to encrypt data in transit between a browser and a website and
+            helps authenticate the website's server. It does not prove that a website is
+            honest or free from malware.
+          </p>
+          <p>
+            Practical example: Check the domain carefully, avoid unexpected downloads and
+            use bookmarks or official apps for important services.
+          </p>
+        </article>
+        <h2>Key takeaways</h2>
+        <ul>
+          <li>A firewall filters network traffic according to rules.</li>
+          <li>
+            HTTPS protects data in transit but does not guarantee a site is trustworthy.
+          </li>
+          <li>
+            A VPN has specific benefits and limitations; it is not a complete security
+            solution.
+          </li>
+        </ul>
+        <a class="btn" href="#module-3">Previous</a>
+        <a class="btn" href="#module-5">Next</a>
+        <button class="btn complete" data-module="4">Mark as completed</button>
+        <a class="btn" href="#quiz-4">Take the quiz</a>
+      </section>
+
+      <section class="page" id="module-5" hidden>
+        <h1>Data Protection and Privacy</h1>
+        <p>
+          Data protection focuses on handling information responsibly throughout its
+          lifecycle. Privacy practices help individuals and organisations reduce
+          unnecessary exposure of personal information.
+        </p>
+        <h2>Learning objectives</h2>
+        <ul>
+          <li>Identify personal and sensitive information.</li>
+          <li>Explain encryption, backups and data breaches.</li>
+          <li>Apply basic data-handling practices.</li>
+          <li>Understand key privacy principles and POPIA awareness.</li>
+        </ul>
+        <article class="card">
+          <h3>6.1 Personal information and PII</h3>
+          <p>
+            Personal information can identify a person directly or indirectly. Examples
+            include names, contact details, identity numbers, location information and
+            online identifiers. Sensitive information requires particular care.
+          </p>
+          <p>
+            Practical example: Collect only information needed for a clear purpose. Share it
+            only with authorised recipients and use approved storage systems.
+          </p>
+        </article>
+        <article class="card">
+          <h3>6.2 Data breaches</h3>
+          <p>
+            A data breach involves unauthorised access to, disclosure of, alteration of or
+            loss of personal or confidential information. Causes can include phishing,
+            misconfigured systems, lost devices, weak access controls and accidental
+            disclosure.
+          </p>
+          <p>
+            Practical example: If you suspect a breach, report it promptly through the
+            organisation's incident process. Do not hide the incident or investigate beyond
+            your authority.
+          </p>
+        </article>
+        <article class="card">
+          <h3>6.3 Encryption and backups</h3>
+          <p>
+            Encryption transforms readable data into a protected form that can be read only
+            with the appropriate key. Backups are separate copies used to restore data after
+            loss, corruption or attack. Backups should be protected and restoration should
+            be tested.
+          </p>
+          <p>
+            Practical example: Use device and storage encryption where available. Keep
+            backups protected from ransomware, including by maintaining offline or otherwise
+            isolated copies where appropriate.
+          </p>
+        </article>
+        <article class="card">
+          <h3>6.4 Privacy and POPIA awareness</h3>
+          <p>
+            South Africa's Protection of Personal Information Act (POPIA) sets conditions
+            for the lawful processing of personal information. Important principles include
+            accountability, processing limitation, purpose specification, information
+            quality, openness, security safeguards and data-subject participation.
+          </p>
+          <p>
+            Practical example: Follow your organisation's privacy policies. Do not collect,
+            use or disclose personal information for unrelated purposes. Escalate privacy
+            questions to the responsible person or Information Officer.
+          </p>
+        </article>
+        <h2>Key takeaways</h2>
+        <ul>
+          <li>
+            Treat personal information carefully and share it only when authorised.
+          </li>
+          <li>Encryption protects confidentiality; backups support recovery.</li>
+          <li>
+            POPIA governs the responsible processing of personal information in South
+            Africa.
+          </li>
+        </ul>
+        <a class="btn" href="#module-4">Previous</a>
+        <a class="btn" href="#module-6">Next</a>
+        <button class="btn complete" data-module="5">Mark as completed</button>
+        <a class="btn" href="#quiz-5">Take the quiz</a>
+      </section>
+
+      <section class="page" id="module-6" hidden>
+        <h1>Social Media and Digital Safety</h1>
+        <p>
+          Social media can expose personal information and create opportunities for scams,
+          impersonation and harassment. Good privacy habits reduce the amount of
+          information available to attackers.
+        </p>
+        <h2>Learning objectives</h2>
+        <ul>
+          <li>Explain digital footprints and oversharing risks.</li>
+          <li>Apply social media privacy and account security settings.</li>
+          <li>Recognise impersonation and online scams.</li>
+          <li>Respond safely to suspicious interactions.</li>
+        </ul>
+        <article class="card">
+          <h3>7.1 Digital footprints</h3>
+          <p>
+            A digital footprint is the information about a person created through online
+            activity. It can include posts, comments, photos, likes, location tags and
+            information shared by others. Some information may remain accessible even after
+            deletion.
+          </p>
+          <p>
+            Practical example: Pause before posting. Consider whether a post reveals your
+            location, routine, workplace, school, travel plans or answers to account
+            security questions.
+          </p>
+        </article>
+        <article class="card">
+          <h3>7.2 Privacy settings</h3>
+          <p>
+            Privacy settings can limit who sees posts, profile details, contact information
+            and location data. Settings differ between platforms and may change over time.
+          </p>
+          <p>
+            Practical example: Review privacy settings regularly, restrict profile
+            visibility where appropriate and remove app permissions you no longer need.
+          </p>
+        </article>
+        <article class="card">
+          <h3>7.3 Scams and impersonation</h3>
+          <p>
+            Scammers may create fake profiles, impersonate friends or brands, offer
+            unrealistic prizes, request urgent payments or send malicious links. An account
+            that appears familiar may have been compromised.
+          </p>
+          <p>
+            Practical example: Verify unusual requests through another channel. Never share
+            one-time codes or passwords, even with someone claiming to be support.
+          </p>
+        </article>
+        <article class="card">
+          <h3>7.4 Safe online behaviour</h3>
+          <p>
+            Use unique passwords and MFA, keep personal details private, block and report
+            abusive or suspicious accounts, and preserve evidence when reporting serious
+            incidents. Think carefully before accepting unknown friend or connection
+            requests.
+          </p>
+          <p>
+            Practical example: If someone threatens or exploits you, do not engage further.
+            Use the platform's reporting tools and seek help from a trusted person or
+            appropriate authority.
+          </p>
+        </article>
+        <h2>Key takeaways</h2>
+        <ul>
+          <li>Posts and photos can reveal more than intended.</li>
+          <li>Review privacy settings and connected applications.</li>
+          <li>Verify money or information requests through a separate channel.</li>
+        </ul>
+        <a class="btn" href="#module-5">Previous</a>
+        <a class="btn" href="#module-7">Next</a>
+        <button class="btn complete" data-module="6">Mark as completed</button>
+        <a class="btn" href="#quiz-6">Take the quiz</a>
+      </section>
+
+      <section class="page" id="module-7" hidden>
+        <h1>Device and Application Security</h1>
+        <p>
+          Devices and applications need ongoing maintenance. Secure configuration,
+          updates, permissions and safe installation practices help reduce
+          vulnerabilities.
+        </p>
+        <h2>Learning objectives</h2>
+        <ul>
+          <li>Explain why updates and patches matter.</li>
+          <li>Apply basic mobile and computer security practices.</li>
+          <li>Review application permissions.</li>
+          <li>Describe device encryption and secure installation.</li>
+        </ul>
+        <article class="card">
+          <h3>8.1 Updates and patching</h3>
+          <p>
+            Software updates may fix security vulnerabilities, correct errors and improve
+            stability. A vulnerability is a weakness that could be exploited. A patch is an
+            update that addresses a problem, including a security issue.
+          </p>
+          <p>
+            Practical example: Enable automatic updates where suitable and restart devices
+            when required. Apply updates from official vendors and follow organisational
+            change procedures for business systems.
+          </p>
+        </article>
+        <article class="card">
+          <h3>8.2 Device security</h3>
+          <p>
+            Protect devices with a screen lock, strong authentication, encryption and
+            security software. Enable device-finding or remote-wipe features where
+            appropriate. Avoid leaving devices unattended and report lost devices quickly.
+          </p>
+          <p>
+            Practical example: Use standard user accounts for everyday tasks when possible.
+            Lock your screen when stepping away and do not connect unknown USB devices.
+          </p>
+        </article>
+        <article class="card">
+          <h3>8.3 Application permissions</h3>
+          <p>
+            Applications may request access to location, camera, microphone, contacts, files
+            or notifications. Permissions should match the app's purpose and be limited to
+            what is necessary.
+          </p>
+          <p>
+            Practical example: Review permissions in device settings. Remove access that is
+            unnecessary and uninstall apps you no longer use.
+          </p>
+        </article>
+        <article class="card">
+          <h3>8.4 Safe installation and maintenance</h3>
+          <p>
+            Install applications from official stores or trusted vendor websites. Check the
+            publisher, requested permissions and reputation. Avoid pirated software and
+            unexpected installers. Remove unsupported software when possible.
+          </p>
+          <p>
+            Practical example: For work devices, use approved software and contact IT before
+            installing tools. Keep an inventory of devices and applications where required.
+          </p>
+        </article>
+        <h2>Key takeaways</h2>
+        <ul>
+          <li>Apply updates from trusted sources promptly.</li>
+          <li>Lock and encrypt devices and report lost equipment.</li>
+          <li>Limit app permissions and install only trusted software.</li>
+        </ul>
+        <a class="btn" href="#module-6">Previous</a>
+        <button class="btn complete" data-module="7">Mark as completed</button>
+        <a class="btn" href="#quiz-7">Take the quiz</a>
+      </section>
+
+      <section class="page" id="topics" hidden>
+        <h1>Topics</h1>
+        <input id="search" aria-label="Search topics" placeholder="Search, for example phishing or VPN">
+        <ul id="results">
+          <li><a href="#module-0">1.1 What is cybersecurity?</a> in Introduction to Cybersecurity</li>
+          <li><a href="#module-0">1.2 Why cybersecurity matters</a> in Introduction to Cybersecurity</li>
+          <li><a href="#module-0">1.3 The CIA triad</a> in Introduction to Cybersecurity</li>
+          <li><a href="#module-0">1.4 Digital assets, threats and controls</a> in Introduction to Cybersecurity</li>
+          <li><a href="#module-1">2.1 Strong and unique passwords</a> in Password and Account Security</li>
+          <li><a href="#module-1">2.2 Password managers</a> in Password and Account Security</li>
+          <li><a href="#module-1">2.3 Multi-factor authentication (MFA)</a> in Password and Account Security</li>
+          <li><a href="#module-1">2.4 Authentication, authorisation and SSO</a> in Password and Account Security</li>
+          <li><a href="#module-2">3.1 Understanding phishing</a> in Phishing and Social Engineering</li>
+          <li><a href="#module-2">3.2 Common forms of phishing</a> in Phishing and Social Engineering</li>
+          <li><a href="#module-2">3.3 Inspecting suspicious messages</a> in Phishing and Social Engineering</li>
+          <li><a href="#module-2">3.4 Safe response and reporting</a> in Phishing and Social Engineering</li>
+          <li><a href="#module-3">4.1 What is malware?</a> in Malware and Cyber Threats</li>
+          <li><a href="#module-3">4.2 Common malware types</a> in Malware and Cyber Threats</li>
+          <li><a href="#module-3">4.3 Warning signs</a> in Malware and Cyber Threats</li>
+          <li><a href="#module-3">4.4 Prevention and response</a> in Malware and Cyber Threats</li>
+          <li><a href="#module-4">5.1 Network security basics</a> in Network and Internet Security</li>
+          <li><a href="#module-4">5.2 Firewalls</a> in Network and Internet Security</li>
+          <li><a href="#module-4">5.3 Public Wi-Fi and VPNs</a> in Network and Internet Security</li>
+          <li><a href="#module-4">5.4 HTTPS and safe browsing</a> in Network and Internet Security</li>
+          <li><a href="#module-5">6.1 Personal information and PII</a> in Data Protection and Privacy</li>
+          <li><a href="#module-5">6.2 Data breaches</a> in Data Protection and Privacy</li>
+          <li><a href="#module-5">6.3 Encryption and backups</a> in Data Protection and Privacy</li>
+          <li><a href="#module-5">6.4 Privacy and POPIA awareness</a> in Data Protection and Privacy</li>
+          <li><a href="#module-6">7.1 Digital footprints</a> in Social Media and Digital Safety</li>
+          <li><a href="#module-6">7.2 Privacy settings</a> in Social Media and Digital Safety</li>
+          <li><a href="#module-6">7.3 Scams and impersonation</a> in Social Media and Digital Safety</li>
+          <li><a href="#module-6">7.4 Safe online behaviour</a> in Social Media and Digital Safety</li>
+          <li><a href="#module-7">8.1 Updates and patching</a> in Device and Application Security</li>
+          <li><a href="#module-7">8.2 Device security</a> in Device and Application Security</li>
+          <li><a href="#module-7">8.3 Application permissions</a> in Device and Application Security</li>
+          <li><a href="#module-7">8.4 Safe installation and maintenance</a> in Device and Application Security</li>
+        </ul>
+        <p id="no-results" hidden>No topics match. Try a shorter word.</p>
+      </section>
+
+      <section class="page" id="quizzes" hidden>
+        <h1>Quizzes</h1>
+        <div class="grid">
+          <div class="card">
+            <h3>Introduction to Cybersecurity</h3>
+            <p>Best score: <span class="best" data-module="0">not attempted</span></p>
+            <a class="btn" href="#quiz-0">Start quiz</a>
+          </div>
+          <div class="card">
+            <h3>Password and Account Security</h3>
+            <p>Best score: <span class="best" data-module="1">not attempted</span></p>
+            <a class="btn" href="#quiz-1">Start quiz</a>
+          </div>
+          <div class="card">
+            <h3>Phishing and Social Engineering</h3>
+            <p>Best score: <span class="best" data-module="2">not attempted</span></p>
+            <a class="btn" href="#quiz-2">Start quiz</a>
+          </div>
+          <div class="card">
+            <h3>Malware and Cyber Threats</h3>
+            <p>Best score: <span class="best" data-module="3">not attempted</span></p>
+            <a class="btn" href="#quiz-3">Start quiz</a>
+          </div>
+          <div class="card">
+            <h3>Network and Internet Security</h3>
+            <p>Best score: <span class="best" data-module="4">not attempted</span></p>
+            <a class="btn" href="#quiz-4">Start quiz</a>
+          </div>
+          <div class="card">
+            <h3>Data Protection and Privacy</h3>
+            <p>Best score: <span class="best" data-module="5">not attempted</span></p>
+            <a class="btn" href="#quiz-5">Start quiz</a>
+          </div>
+          <div class="card">
+            <h3>Social Media and Digital Safety</h3>
+            <p>Best score: <span class="best" data-module="6">not attempted</span></p>
+            <a class="btn" href="#quiz-6">Start quiz</a>
+          </div>
+          <div class="card">
+            <h3>Device and Application Security</h3>
+            <p>Best score: <span class="best" data-module="7">not attempted</span></p>
+            <a class="btn" href="#quiz-7">Start quiz</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="page" id="quiz-0" hidden>
+        <h1>Introduction to Cybersecurity quiz</h1>
+        <div class="question" data-answer="0">
+          <h3>Which statement best describes cybersecurity?</h3>
+          <button class="opt">Protecting digital systems and information from unauthorised access, damage or disruption</button>
+          <button class="opt">Making every computer run faster</button>
+          <button class="opt">Using social media safely only</button>
+          <button class="opt">Replacing all passwords every day</button>
+          <p class="explanation" hidden>
+            Cybersecurity protects systems, networks, applications and information against a
+            range of threats.
+          </p>
+        </div>
+        <div class="question" data-answer="1">
+          <h3>
+            Which part of the CIA triad ensures information is changed only in authorised
+            ways?
+          </h3>
+          <button class="opt">Availability</button>
+          <button class="opt">Integrity</button>
+          <button class="opt">Confidentiality</button>
+          <button class="opt">Authentication</button>
+          <p class="explanation" hidden>
+            Integrity concerns accuracy and protection against unauthorised modification.
+          </p>
+        </div>
+        <div class="question" data-answer="2">
+          <h3>A weakness in a system that could be exploited is called a:</h3>
+          <button class="opt">Threat</button>
+          <button class="opt">Control</button>
+          <button class="opt">Vulnerability</button>
+          <button class="opt">Incident</button>
+          <p class="explanation" hidden>A vulnerability is a weakness; a threat may exploit it.</p>
+        </div>
+        <div class="question" data-answer="2">
+          <h3>Which is an example of an availability control?</h3>
+          <button class="opt">Encrypting a file</button>
+          <button class="opt">Using a screen privacy filter</button>
+          <button class="opt">Maintaining tested backups</button>
+          <button class="opt">Hiding a username</button>
+          <p class="explanation" hidden>Backups can help restore data and services after loss or disruption.</p>
+        </div>
+        <div class="question" data-answer="0">
+          <h3>Which is a digital asset?</h3>
+          <button class="opt">A user account</button>
+          <button class="opt">A paper cup</button>
+          <button class="opt">A desk lamp with no connection to systems</button>
+          <button class="opt">A wall poster</button>
+          <p class="explanation" hidden>
+            Digital assets include accounts, devices, applications, data and network
+            services.
+          </p>
+        </div>
+        <p class="score" hidden>You scored <strong></strong></p>
+        <button class="btn retake">Retake quiz</button>
+        <a class="btn" href="#module-0">Review module</a>
+      </section>
+
+      <section class="page" id="quiz-1" hidden>
+        <h1>Password and Account Security quiz</h1>
+        <div class="question" data-answer="0">
+          <h3>Which password is generally the best choice?</h3>
+          <button class="opt">A unique, long passphrase not used elsewhere</button>
+          <button class="opt">Your first name and birth year</button>
+          <button class="opt">The same password used for every account</button>
+          <button class="opt">A common word with 123 at the end</button>
+          <p class="explanation" hidden>Long, unique passwords reduce guessing and credential-stuffing risks.</p>
+        </div>
+        <div class="question" data-answer="1">
+          <h3>What is the main purpose of a password manager?</h3>
+          <button class="opt">To share passwords with friends</button>
+          <button class="opt">To store and generate unique passwords in a protected vault</button>
+          <button class="opt">To remove the need for software updates</button>
+          <button class="opt">To make public Wi-Fi secure</button>
+          <p class="explanation" hidden>A password manager helps create and store unique passwords securely.</p>
+        </div>
+        <div class="question" data-answer="1">
+          <h3>Which option is an example of something you have for MFA?</h3>
+          <button class="opt">A password</button>
+          <button class="opt">A security key</button>
+          <button class="opt">A memorable childhood street</button>
+          <button class="opt">A username</button>
+          <p class="explanation" hidden>A physical security key is a possession factor.</p>
+        </div>
+        <div class="question" data-answer="1">
+          <h3>What does authentication do?</h3>
+          <button class="opt">Determines what a user may access</button>
+          <button class="opt">Verifies a user's identity</button>
+          <button class="opt">Encrypts every file automatically</button>
+          <button class="opt">Creates a backup</button>
+          <p class="explanation" hidden>
+            Authentication verifies identity; authorisation determines permitted actions.
+          </p>
+        </div>
+        <div class="question" data-answer="2">
+          <h3>
+            You receive repeated unexpected MFA approval prompts. What should you do?
+          </h3>
+          <button class="opt">Approve one to stop the alerts</button>
+          <button class="opt">Ignore them and do nothing</button>
+          <button class="opt">Deny them and report the activity</button>
+          <button class="opt">Share your code with the caller</button>
+          <p class="explanation" hidden>
+            Unexpected prompts may indicate an attempted account takeover or MFA fatigue
+            attack.
+          </p>
+        </div>
+        <p class="score" hidden>You scored <strong></strong></p>
+        <button class="btn retake">Retake quiz</button>
+        <a class="btn" href="#module-1">Review module</a>
+      </section>
+
+      <section class="page" id="quiz-2" hidden>
+        <h1>Phishing and Social Engineering quiz</h1>
+        <div class="question" data-answer="1">
+          <h3>What is phishing?</h3>
+          <button class="opt">A method of encrypting a hard drive</button>
+          <button class="opt">A deceptive attempt to trick people into revealing information or taking unsafe actions</button>
+          <button class="opt">A routine software update</button>
+          <button class="opt">A type of network cable</button>
+          <p class="explanation" hidden>
+            Phishing uses deceptive messages or sites to steal information or trigger unsafe
+            actions.
+          </p>
+        </div>
+        <div class="question" data-answer="1">
+          <h3>A phishing attempt delivered by SMS is commonly called:</h3>
+          <button class="opt">Vishing</button>
+          <button class="opt">Smishing</button>
+          <button class="opt">Whaling</button>
+          <button class="opt">Spoofing</button>
+          <p class="explanation" hidden>Smishing is phishing through SMS or text messages.</p>
+        </div>
+        <div class="question" data-answer="2">
+          <h3>
+            An email asks you to urgently update payroll bank details. What is the safest
+            response?
+          </h3>
+          <button class="opt">Use the link in the email</button>
+          <button class="opt">Reply with the requested details</button>
+          <button class="opt">Verify the request using a known trusted contact method</button>
+          <button class="opt">Forward it to everyone</button>
+          <p class="explanation" hidden>
+            Verify unusual or financial requests through a separate trusted channel.
+          </p>
+        </div>
+        <div class="question" data-answer="1">
+          <h3>Which is a warning sign of phishing?</h3>
+          <button class="opt">A request you expected and verified</button>
+          <button class="opt">An unexpected message demanding immediate action</button>
+          <button class="opt">A known bookmark to an official site</button>
+          <button class="opt">A routine message in an authenticated portal</button>
+          <p class="explanation" hidden>
+            Urgency and unexpected requests are common social-engineering tactics.
+          </p>
+        </div>
+        <div class="question" data-answer="1">
+          <h3>
+            You entered your password on a suspicious site. What should you do first?
+          </h3>
+          <button class="opt">Wait to see what happens</button>
+          <button class="opt">Change the password from a trusted device and notify the relevant support team</button>
+          <button class="opt">Delete your browser history only</button>
+          <button class="opt">Send the password to a colleague</button>
+          <p class="explanation" hidden>
+            Change exposed credentials promptly, enable MFA and report the incident.
+          </p>
+        </div>
+        <p class="score" hidden>You scored <strong></strong></p>
+        <button class="btn retake">Retake quiz</button>
+        <a class="btn" href="#module-2">Review module</a>
+      </section>
+
+      <section class="page" id="quiz-3" hidden>
+        <h1>Malware and Cyber Threats quiz</h1>
+        <div class="question" data-answer="0">
+          <h3>What is malware?</h3>
+          <button class="opt">Software designed to perform harmful or unauthorised actions</button>
+          <button class="opt">Any software with a dark theme</button>
+          <button class="opt">A secure backup</button>
+          <button class="opt">A network firewall</button>
+          <p class="explanation" hidden>
+            Malware is malicious software that may steal data, disrupt systems or provide
+            unauthorised access.
+          </p>
+        </div>
+        <div class="question" data-answer="1">
+          <h3>Which malware type commonly disguises itself as legitimate software?</h3>
+          <button class="opt">Worm</button>
+          <button class="opt">Trojan</button>
+          <button class="opt">Firewall</button>
+          <button class="opt">Patch</button>
+          <p class="explanation" hidden>
+            A Trojan pretends to be legitimate software to persuade users to run it.
+          </p>
+        </div>
+        <div class="question" data-answer="1">
+          <h3>Which statement best describes ransomware?</h3>
+          <button class="opt">It improves device performance</button>
+          <button class="opt">It may deny access to data and demand payment</button>
+          <button class="opt">It filters network traffic</button>
+          <button class="opt">It manages passwords</button>
+          <p class="explanation" hidden>
+            Ransomware commonly encrypts or otherwise blocks access to data and demands a
+            ransom.
+          </p>
+        </div>
+        <div class="question" data-answer="2">
+          <h3>What is a sensible way to reduce malware risk?</h3>
+          <button class="opt">Install pirated applications</button>
+          <button class="opt">Disable all updates</button>
+          <button class="opt">Download software from trusted sources and keep it updated</button>
+          <button class="opt">Open every attachment</button>
+          <p class="explanation" hidden>
+            Trusted sources and timely updates reduce exposure to malicious software and
+            known vulnerabilities.
+          </p>
+        </div>
+        <div class="question" data-answer="1">
+          <h3>You suspect a work computer is infected. What should you do?</h3>
+          <button class="opt">Hide the issue</button>
+          <button class="opt">Follow the incident reporting process and contact IT/security support</button>
+          <button class="opt">Install an unknown cleaner</button>
+          <button class="opt">Copy files to every USB drive</button>
+          <p class="explanation" hidden>
+            Prompt reporting helps responders contain and investigate the incident safely.
+          </p>
+        </div>
+        <p class="score" hidden>You scored <strong></strong></p>
+        <button class="btn retake">Retake quiz</button>
+        <a class="btn" href="#module-3">Review module</a>
+      </section>
+
+      <section class="page" id="quiz-4" hidden>
+        <h1>Network and Internet Security quiz</h1>
+        <div class="question" data-answer="0">
+          <h3>What is the primary function of a firewall?</h3>
+          <button class="opt">Control network traffic according to rules</button>
+          <button class="opt">Write documents</button>
+          <button class="opt">Create user passwords</button>
+          <button class="opt">Guarantee that websites are genuine</button>
+          <p class="explanation" hidden>Firewalls allow or block traffic according to configured rules.</p>
+        </div>
+        <div class="question" data-answer="1">
+          <h3>What does a VPN generally provide?</h3>
+          <button class="opt">A guarantee of complete anonymity</button>
+          <button class="opt">An encrypted tunnel to a VPN service or network</button>
+          <button class="opt">Protection from every type of malware</button>
+          <button class="opt">Proof that a website is safe</button>
+          <p class="explanation" hidden>
+            A VPN can protect traffic between a device and the VPN endpoint but is not a
+            complete security solution.
+          </p>
+        </div>
+        <div class="question" data-answer="0">
+          <h3>What does HTTPS help protect?</h3>
+          <button class="opt">Data in transit between the browser and website</button>
+          <button class="opt">A device from physical theft</button>
+          <button class="opt">A website from all scams</button>
+          <button class="opt">A user from weak passwords</button>
+          <p class="explanation" hidden>
+            HTTPS uses TLS to encrypt traffic in transit and authenticate the server.
+          </p>
+        </div>
+        <div class="question" data-answer="2">
+          <h3>When using public Wi-Fi, which practice is safest?</h3>
+          <button class="opt">Connect to any network with a familiar name</button>
+          <button class="opt">Disable device security</button>
+          <button class="opt">Use trusted connections, verify the network and avoid sensitive activity on untrusted Wi-Fi</button>
+          <button class="opt">Ignore certificate warnings</button>
+          <p class="explanation" hidden>
+            Public Wi-Fi may be untrusted; verify the network and use secure connections.
+          </p>
+        </div>
+        <div class="question" data-answer="1">
+          <h3>Does the padlock/HTTPS indicator prove that a website is honest?</h3>
+          <button class="opt">Yes, always</button>
+          <button class="opt">No, it protects the connection but does not prove the site's intentions</button>
+          <button class="opt">Only on mobile phones</button>
+          <button class="opt">Only when the site has images</button>
+          <p class="explanation" hidden>A malicious site can also use HTTPS. Check the domain and legitimacy.</p>
+        </div>
+        <p class="score" hidden>You scored <strong></strong></p>
+        <button class="btn retake">Retake quiz</button>
+        <a class="btn" href="#module-4">Review module</a>
+      </section>
+
+      <section class="page" id="quiz-5" hidden>
+        <h1>Data Protection and Privacy quiz</h1>
+        <div class="question" data-answer="0">
+          <h3>Which is an example of personal information?</h3>
+          <button class="opt">A person's identity number</button>
+          <button class="opt">A generic weather icon</button>
+          <button class="opt">A public-domain equation</button>
+          <button class="opt">A random colour</button>
+          <p class="explanation" hidden>
+            An identity number can identify a person and must be handled carefully.
+          </p>
+        </div>
+        <div class="question" data-answer="1">
+          <h3>What does encryption do?</h3>
+          <button class="opt">Deletes all data</button>
+          <button class="opt">Transforms readable data into a protected form requiring the appropriate key</button>
+          <button class="opt">Makes a device waterproof</button>
+          <button class="opt">Automatically reports a breach</button>
+          <p class="explanation" hidden>
+            Encryption helps protect confidentiality by making data unreadable without the
+            appropriate key.
+          </p>
+        </div>
+        <div class="question" data-answer="0">
+          <h3>Why should backups be tested?</h3>
+          <button class="opt">To ensure data can actually be restored</button>
+          <button class="opt">To make passwords shorter</button>
+          <button class="opt">To disable access controls</button>
+          <button class="opt">To increase spam</button>
+          <p class="explanation" hidden>A backup is useful only if it can be restored when needed.</p>
+        </div>
+        <div class="question" data-answer="1">
+          <h3>What is a data breach?</h3>
+          <button class="opt">An authorised software update</button>
+          <button class="opt">Unauthorised access to, disclosure of, alteration of or loss of information</button>
+          <button class="opt">A normal login</button>
+          <button class="opt">A planned backup</button>
+          <p class="explanation" hidden>
+            A breach involves compromise or loss of information's confidentiality, integrity
+            or availability.
+          </p>
+        </div>
+        <div class="question" data-answer="0">
+          <h3>
+            Which South African law regulates the processing of personal information?
+          </h3>
+          <button class="opt">POPIA</button>
+          <button class="opt">Companies Act only</button>
+          <button class="opt">Road Traffic Act</button>
+          <button class="opt">Copyright Act only</button>
+          <p class="explanation" hidden>
+            POPIA sets conditions for the lawful processing of personal information in South
+            Africa.
+          </p>
+        </div>
+        <p class="score" hidden>You scored <strong></strong></p>
+        <button class="btn retake">Retake quiz</button>
+        <a class="btn" href="#module-5">Review module</a>
+      </section>
+
+      <section class="page" id="quiz-6" hidden>
+        <h1>Social Media and Digital Safety quiz</h1>
+        <div class="question" data-answer="0">
+          <h3>What is a digital footprint?</h3>
+          <button class="opt">The information about a person created through online activity</button>
+          <button class="opt">A computer's physical weight</button>
+          <button class="opt">A type of antivirus</button>
+          <button class="opt">A Wi-Fi password</button>
+          <p class="explanation" hidden>
+            Posts, comments, photos, likes and location tags can form part of a digital
+            footprint.
+          </p>
+        </div>
+        <div class="question" data-answer="0">
+          <h3>Which detail could reveal your routine or location?</h3>
+          <button class="opt">A public post showing that you are away from home</button>
+          <button class="opt">A strong unique password stored securely</button>
+          <button class="opt">An updated operating system</button>
+          <button class="opt">A private offline note</button>
+          <p class="explanation" hidden>
+            Travel and location posts can expose routines and make targeting easier.
+          </p>
+        </div>
+        <div class="question" data-answer="1">
+          <h3>
+            A friend messages you asking urgently for money from a new account. What should
+            you do?
+          </h3>
+          <button class="opt">Pay immediately</button>
+          <button class="opt">Verify through another known contact method</button>
+          <button class="opt">Send your password as proof</button>
+          <button class="opt">Click any link they provide</button>
+          <p class="explanation" hidden>
+            The account may be impersonated or compromised. Verify unusual requests
+            separately.
+          </p>
+        </div>
+        <div class="question" data-answer="1">
+          <h3>Why review social media app permissions?</h3>
+          <button class="opt">To allow every app access to everything</button>
+          <button class="opt">To limit access to information and device features the app does not need</button>
+          <button class="opt">To remove the need for passwords</button>
+          <button class="opt">To make posts permanent</button>
+          <p class="explanation" hidden>Limiting unnecessary permissions reduces data exposure.</p>
+        </div>
+        <div class="question" data-answer="2">
+          <h3>What should you do with a suspicious or abusive account?</h3>
+          <button class="opt">Share its private details publicly</button>
+          <button class="opt">Engage in an argument</button>
+          <button class="opt">Block and report it using the platform's tools</button>
+          <button class="opt">Give it your verification code</button>
+          <p class="explanation" hidden>Blocking and reporting helps limit contact and alerts the platform.</p>
+        </div>
+        <p class="score" hidden>You scored <strong></strong></p>
+        <button class="btn retake">Retake quiz</button>
+        <a class="btn" href="#module-6">Review module</a>
+      </section>
+
+      <section class="page" id="quiz-7" hidden>
+        <h1>Device and Application Security quiz</h1>
+        <div class="question" data-answer="0">
+          <h3>Why are software updates important?</h3>
+          <button class="opt">They may fix security vulnerabilities and other defects</button>
+          <button class="opt">They always remove personal files</button>
+          <button class="opt">They make passwords unnecessary</button>
+          <button class="opt">They disable encryption</button>
+          <p class="explanation" hidden>Updates often include security patches that address known weaknesses.</p>
+        </div>
+        <div class="question" data-answer="2">
+          <h3>Which is a good practice for a work computer?</h3>
+          <button class="opt">Use an administrator account for every task</button>
+          <button class="opt">Leave it unlocked when unattended</button>
+          <button class="opt">Use a standard account for everyday work where possible and lock the screen</button>
+          <button class="opt">Install unapproved tools</button>
+          <p class="explanation" hidden>
+            Least privilege and screen locking reduce the impact of misuse or unauthorised
+            access.
+          </p>
+        </div>
+        <div class="question" data-answer="1">
+          <h3>
+            An app requests access to your contacts even though it does not need them. What
+            should you do?
+          </h3>
+          <button class="opt">Grant every permission</button>
+          <button class="opt">Review the request and deny unnecessary access</button>
+          <button class="opt">Share your account password</button>
+          <button class="opt">Turn off device updates</button>
+          <p class="explanation" hidden>
+            Permissions should be limited to what an application needs to function.
+          </p>
+        </div>
+        <div class="question" data-answer="2">
+          <h3>Where should you obtain software?</h3>
+          <button class="opt">An unknown pop-up download site</button>
+          <button class="opt">A pirated software website</button>
+          <button class="opt">An official store or trusted vendor website</button>
+          <button class="opt">A random file-sharing link</button>
+          <p class="explanation" hidden>
+            Trusted sources reduce the risk of installing tampered or malicious software.
+          </p>
+        </div>
+        <div class="question" data-answer="1">
+          <h3>What should you do if a work device is lost?</h3>
+          <button class="opt">Wait several weeks</button>
+          <button class="opt">Report it promptly through the organisation's process</button>
+          <button class="opt">Post all account details online</button>
+          <button class="opt">Disable all security settings</button>
+          <p class="explanation" hidden>
+            Prompt reporting allows the organisation to protect accounts and data, including
+            through remote-wipe measures where available.
+          </p>
+        </div>
+        <p class="score" hidden>You scored <strong></strong></p>
+        <button class="btn retake">Retake quiz</button>
+        <a class="btn" href="#module-7">Review module</a>
+      </section>
+
+      <section class="page" id="challenges" hidden>
+        <h1>Challenges</h1>
+        <p>These are simulated educational exercises.</p>
+        <h2>Spot the phishing email</h2>
+        <div class="card">
+          <p>
+            From: security@paypa1-support.example<br>
+            Subject: URGENT: account closes in 1 hour<br>
+            Dear customer, confirm your password at http://verify-login.example
+          </p>
+        </div>
+        <div class="question" data-answer="2">
+          <h3>Which is a warning sign?</h3>
+          <button class="opt">The misspelled sender domain only</button>
+          <button class="opt">The urgency only</button>
+          <button class="opt">The sender, urgency, generic greeting and password link</button>
+          <p class="explanation" hidden>
+            All of them are warning signs. Open the official site yourself instead.
+          </p>
+        </div>
+        <h2>Password strength test</h2>
+        <p>Use a made-up example, never a real password. Nothing is saved.</p>
+        <input id="password" aria-label="Sample password">
+        <ul>
+          <li data-rule="length">14 or more characters</li>
+          <li data-rule="case">Upper and lower case</li>
+          <li data-rule="number">A number</li>
+          <li data-rule="symbol">A symbol or space</li>
+        </ul>
+        <h2>Safe or unsafe?</h2>
+        <div class="question" data-answer="1">
+          <h3>
+            Logging into banking on open public Wi-Fi after a pop-up asks you to install a
+            certificate.
+          </h3>
+          <button class="opt">Safe</button>
+          <button class="opt">Unsafe</button>
+          <p class="explanation" hidden>It is unsafe. Do not install it; use mobile data.</p>
+        </div>
+      </section>
+
+      <section class="page" id="resources" hidden>
+        <h1>Resources</h1>
+        <h2>Security checklist</h2>
+        <ul>
+          <li>Use a unique passphrase and a password manager.</li>
+          <li>Turn on multi-factor authentication.</li>
+          <li>Install updates promptly.</li>
+          <li>Back up important files and test restoring them.</li>
+        </ul>
+        <h2>Official websites</h2>
+        <ul>
+          <li><a href="https://www.cisa.gov" target="_blank" rel="noopener">CISA</a></li>
+          <li><a href="https://www.microsoft.com/security" target="_blank" rel="noopener">Microsoft Security</a></li>
+          <li><a href="https://owasp.org" target="_blank" rel="noopener">OWASP</a></li>
+          <li><a href="https://www.nist.gov/cybersecurity" target="_blank" rel="noopener">NIST</a></li>
+          <li><a href="https://inforegulator.org.za" target="_blank" rel="noopener">Information Regulator (South Africa)</a></li>
+        </ul>
+      </section>
+
+      <section class="page" id="about" hidden>
+        <h1>About</h1>
+        <p>
+          CyberAware aims to make cybersecurity education accessible, understandable and
+          practical. Our mission is to empower individuals with the knowledge needed to
+          recognise cyber threats, protect personal information and develop safer digital
+          habits.
+        </p>
+        <p>
+          It is designed for beginners, students and anyone who wants safer digital
+          habits.
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      <p>
+        CyberAware: practical cybersecurity education. Your progress stays in this
+        browser only. This is educational material, not professional or legal advice.
+      </p>
+      <p>© 2026 CyberAware</p>
+      <p>Coded by AngelSyntaxx (Octavia Maake)</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
